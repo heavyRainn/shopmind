@@ -1,0 +1,72 @@
+[
+  {
+    "id": "p1",
+    "title": "UrbanShield Waterproof Laptop Backpack",
+    "description": "Waterproof city backpack with padded compartment for 15 inch laptop, comfortable straps and anti-theft pocket.",
+    "category": "backpacks",
+    "brand": "UrbanShield",
+    "price": 79.99,
+    "currency": "EUR",
+    "attributes": ["waterproof", "laptop", "city", "anti-theft", "15 inch"]
+  },
+  {
+    "id": "p2",
+    "title": "TrailPro Hiking Backpack 40L",
+    "description": "Large outdoor hiking backpack with rain cover, waist support and multiple compartments.",
+    "category": "backpacks",
+    "brand": "TrailPro",
+    "price": 129.99,
+    "currency": "EUR",
+    "attributes": ["hiking", "outdoor", "rain cover", "40L"]
+  },
+  {
+    "id": "p3",
+    "title": "Commuter Lite Laptop Bag",
+    "description": "Lightweight laptop shoulder bag for daily office commute. Fits laptops up to 14 inch.",
+    "category": "bags",
+    "brand": "Commuter",
+    "price": 49.99,
+    "currency": "EUR",
+    "attributes": ["laptop", "office", "lightweight", "14 inch"]
+  },
+  {
+    "id": "p4",
+    "title": "RainGuard Urban Jacket",
+    "description": "Lightweight waterproof jacket for city use, breathable material, suitable for mild rainy weather.",
+    "category": "jackets",
+    "brand": "RainGuard",
+    "price": 159.99,
+    "currency": "EUR",
+    "attributes": ["waterproof", "lightweight", "city", "breathable"]
+  },
+  {
+    "id": "p5",
+    "title": "StormPeak Winter Jacket",
+    "description": "Warm insulated winter jacket for cold weather, windproof and water resistant.",
+    "category": "jackets",
+    "brand": "StormPeak",
+    "price": 219.99,
+    "currency": "EUR",
+    "attributes": ["winter", "warm", "insulated", "windproof"]
+  },
+  {
+    "id": "p6",
+    "title": "RunFlex Road Running Shoes",
+    "description": "Lightweight running shoes for asphalt and city running, breathable mesh and soft cushioning.",
+    "category": "shoes",
+    "brand": "RunFlex",
+    "price": 89.99,
+    "currency": "EUR",
+    "attributes": ["running", "lightweight", "road", "breathable"]
+  },
+  {
+    "id": "p7",
+    "title": "TrailGrip Outdoor Shoes",
+    "description": "Durable trail shoes for forest paths, mud and uneven terrain.",
+    "category": "shoes",
+    "brand": "TrailGrip",
+    "price": 119.99,
+    "currency": "EUR",
+    "attributes": ["trail", "outdoor", "durable", "grip"]
+  }
+]
